@@ -7,8 +7,9 @@ Aqui está meu primeiro programa em C, exibindo a clássica mensagem:
 
 "Hello, World!"
 
-Este projeto marca o começo do meu aprendizado em programação, versionamento com Git e uso do GitHub.
+Este projeto marca o começo do meu aprendizado em programação, versionamento com Git e uso do GitHub :)
 
-🚀 Em constante evolução.
+
+
 
 
